@@ -1,0 +1,8 @@
+# FICTIONAL TRAINING DATA - all persons, places and events are invented.
+# GPS tracker export, vehicle KA-99-Z-4417 (Kaveri Freight Pvt Ltd)
+timestamp,lat,lon,speed_kmh,place
+2026-06-08T21:05:00,12.9701,77.5101,34,Kaveri Freight office
+2026-06-08T21:31:00,12.9812,77.5233,0,Hotel Lakeview
+2026-06-08T21:58:00,12.9905,77.5420,28,Ring Road
+2026-06-08T22:41:00,13.0018,77.5612,0,Sunrise godown
+2026-06-09T00:37:00,13.0018,77.5612,12,Sunrise godown exit

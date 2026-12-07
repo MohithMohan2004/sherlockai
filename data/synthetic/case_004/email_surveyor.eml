@@ -1,0 +1,26 @@
+From: Rohan Kapoor <rohan.kapoor@marigold-insurance.example>
+To: SI N. Pillai <n.pillai@marigold-police.example>
+Date: Thu, 17 Sep 2026 12:05:00 +0530
+Subject: Bluefin claim MPI/FIRE/2291/2026 - revised amount
+Message-ID: <claim-2291-rev@marigold-insurance.example>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="BOUNDARY"
+
+--BOUNDARY
+Content-Type: text/plain; charset=utf-8
+
+FICTIONAL TRAINING DATA - all persons, places and events are invented.
+
+Sir,
+
+The insured submitted a revised claim form at 11:30 today raising the stock loss from INR 18,00,000 to INR 82,00,000. The stock register shared on 2026-09-15 totals INR 17,95,000.
+I have attached the surveyor's preliminary note.
+
+Rohan Kapoor
+Surveyor, Marigold Insurance
+--BOUNDARY
+Content-Type: text/plain; name="surveyor_note.txt"
+Content-Disposition: attachment; filename="surveyor_note.txt"
+
+Preliminary: loss estimate consistent with stock register, not with revised claim.
+--BOUNDARY--

@@ -1,0 +1,8 @@
+# FICTIONAL TRAINING DATA - all persons, places and events are invented.
+# Bluefin Cold Storage stock register as of 2026-09-14
+sku,description,qty_kg,rate_inr_per_kg,value_inr
+PR-01,Frozen prawns,1200,650,780000
+SQ-02,Frozen squid,900,400,360000
+FF-03,Fish fillets,1300,350,455000
+CR-04,Crab meat,250,800,200000
+TOTAL,,,,1795000

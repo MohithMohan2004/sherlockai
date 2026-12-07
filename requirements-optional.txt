@@ -1,0 +1,5 @@
+# Optional analysis capabilities (each is auto-detected; nothing breaks without them)
+faster-whisper      # speech-to-text for video/audio evidence (downloads a Whisper model on first use)
+fastembed           # true semantic search (local BAAI/bge-small-en-v1.5); set SHERLOCK_EMBEDDINGS=fastembed
+pytesseract         # OCR with bounding boxes; also needs the `tesseract` system binary
+rapidocr_onnxruntime==1.4.4  # local OCR with boxes, pip-only (no system binary); used when tesseract is absent
