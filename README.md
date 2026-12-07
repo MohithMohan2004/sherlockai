@@ -10,16 +10,27 @@ identify people.
 
 ## Architecture
 
+```mermaid
+flowchart LR
+    O["Orchestrator<br/>(LangGraph)"] --> E[Evidence]
+    O --> D[Document]
+    O --> M[Video / Image]
+    E --> F[Forensic]
+    D --> T[Timeline]
+    D --> R[Relationship]
+    M --> R
+    F --> C[Critic]
+    T --> C
+    R --> C
+    C --> REP[Report]
 ```
-                 +--> Evidence agent ----> Forensic agent -------+
-   Orchestrator -+--> Document agent ----> Timeline agent -------+--> Critic --> Report
-   (LangGraph)   +--> Video/Image agent -+                       |
-                                         +-> Relationship agent -+
-                     Document agent -----+
-                              |
-         shared store: SQLite (findings, entities, relationships, events, citations,
-                       text segments + FTS5 keyword index + vector embeddings)
-```
+
+The Orchestrator starts Evidence, Document and Video/Image in parallel. Forensic waits for
+Evidence, Timeline for Document, and Relationship for both Document and Video/Image. The Critic
+runs once Forensic, Timeline and Relationship have finished, and the Report is built last.
+All agents read from and write to one shared store: SQLite holding findings, entities,
+relationships, events, citations and text segments, with an FTS5 keyword index and vector
+embeddings.
 
 | Agent | What it does | Code |
 |---|---|---|
